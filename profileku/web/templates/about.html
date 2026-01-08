@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="row align-items-start">
+    <div class="col-md-4 text-center mb-4">
+        <img src="/media/potoabout.jpeg"
+             class="img-fluid rounded shadow"
+             alt="Foto Profil"
+             style="max-width: 250px;">
+    </div>
+    <div class="col-md-8">
+        <h2 class="mb-1">Get to Know Me</h2>
+        <p class="text-muted">
+        Mahasiswa STT Nurul Fikri • Web Developer Pemula • Aktif Berorganisasi
+        </p>
+        <ul class="list-unstyled mb-4">
+        <li class="mb-2">
+                <strong>Nama:</strong> Wahyu Irawan Saputra
+            </li>
+            <li class="mb-2">
+                <strong>Asal:</strong> Sumatera Barat, Kota Padang
+            </li>
+            <li class="mb-2">
+                <strong>Hobi:</strong> Badminton, Renang dan Travelling
+            </li>
+            <li class="mb-2">
+                <strong>Moto:</strong> 
+                <em>"Dima bumi dipijak, di situ langik dijunjuang,"</em>
+            </li>
+        </ul>
+        <h2>Riwayat Pendidikan</h2>
+        <table class="table table-bordered">
+            <tr>
+                <th>Tahun</th>
+                <th>Institusi</th>
+            </tr>
+            <tr>
+                <td>2011 - 2012</td>
+                <td>TK</td>
+            </tr>
+            <tr>
+                <td>2012 - 2018</td>
+                <td>SD</td>
+            </tr>
+            <tr>
+                <td>2018 - 2021</td>
+                <td>MTSN</td>
+            </tr>
+            <tr>
+                <td>2021 - 2024</td>
+                <td>SMK</td>
+            </tr>
+            <tr>
+                <td>2024 - 2025</td>
+                <td>PONPES</td>
+            </tr>
+            <tr>
+                <td>2025 - Sekarang</td>
+                <td>STT Nurul Fikri</td>
+            </tr>
+        </table>
+
+        <h2 class="mt-4">Riwayat Organisasi</h2>
+        <table class="table table-striped">
+            <tr>
+                <th>Tahun</th>
+                <th>Organisasi</th>
+            </tr>
+            <tr>
+                <td>2013 - 2018</td>
+                <td>KET KEL</td>
+            </tr>   
+            <tr>
+                <td>2019 - 2021</td>
+                <td>OSIM</td>
+            </tr>
+            <tr>
+                <td>2022 - 2023</td>
+                <td>OSIS</td>
+            </tr>
+            <tr>
+                <td>2024 - 2025</td>
+                <td>BEM PENDIDIKAN</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+{% endblock %}

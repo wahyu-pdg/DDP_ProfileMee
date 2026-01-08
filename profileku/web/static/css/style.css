@@ -1,0 +1,13 @@
+.btn-primary {
+  background-color: #0d6efd;
+}
+
+body {
+  background-color: lightyellow;
+}
+
+.gallery-img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  width: 100%;
+}
